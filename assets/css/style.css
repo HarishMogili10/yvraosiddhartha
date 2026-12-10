@@ -1,0 +1,717 @@
+/* ==========================================================================
+   Y.V. Rao Siddhartha College of Education - Academic Design System
+   Colors: Navy Blue (#0B2447), Royal Blue (#19376D / #1E40AF), Gold (#C9972C)
+   ========================================================================== */
+
+:root {
+    --navy-900: #071730;
+    --navy-800: #0B2447;
+    --royal-700: #19376D;
+    --royal-600: #1D4ED8;
+    --royal-100: #EAF0FB;
+    --gold-500: #C9972C;
+    --gold-400: #DFB047;
+    --gold-100: #FDF6E4;
+    --surface-white: #FFFFFF;
+    --surface-light: #F6F8FB;
+    --surface-subtle: #EDF2F7;
+    --ink-900: #132238;
+    --ink-700: #334155;
+    --ink-500: #5B6B7F;
+    --border-soft: #E2E8F0;
+    --shadow-sm: 0 2px 10px rgba(11, 36, 71, 0.06);
+    --shadow-md: 0 10px 30px rgba(11, 36, 71, 0.09);
+    --shadow-lg: 0 20px 45px rgba(11, 36, 71, 0.14);
+    --radius-sm: 0.5rem;
+    --radius-md: 0.875rem;
+    --radius-lg: 1.25rem;
+    --transition: all 0.25s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: var(--ink-700);
+    background-color: var(--surface-white);
+    line-height: 1.65;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .font-serif {
+    font-family: 'Merriweather', Georgia, serif;
+    color: var(--ink-900);
+    letter-spacing: -0.01em;
+}
+
+a {
+    color: var(--royal-700);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+a:hover {
+    color: var(--royal-600);
+}
+
+.bg-navy {
+    background-color: var(--navy-800) !important;
+}
+
+.bg-light-academic {
+    background-color: var(--surface-light) !important;
+}
+
+.text-navy {
+    color: var(--navy-800) !important;
+}
+
+.text-royal {
+    color: var(--royal-700) !important;
+}
+
+.text-gold {
+    color: var(--gold-400) !important;
+}
+
+.skip-to-content {
+    position: absolute;
+    top: 0.5rem;
+    left: 0.5rem;
+    z-index: 2000;
+    padding: 0.5rem 1rem;
+    background: var(--navy-800);
+    color: #fff;
+    border-radius: var(--radius-sm);
+}
+
+/* ==========================================================================
+   Top Utility Bar & Sticky Header
+   ========================================================================== */
+
+.top-utility-bar {
+    background-color: var(--navy-900);
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.8125rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.top-utility-bar .utility-link,
+.top-utility-bar .utility-meta {
+    color: rgba(255, 255, 255, 0.88);
+    font-weight: 500;
+}
+
+.top-utility-bar .utility-link:hover {
+    color: var(--gold-400);
+}
+
+.top-utility-bar .utility-sep {
+    color: rgba(255, 255, 255, 0.25);
+}
+
+.site-header {
+    z-index: 1030;
+    transition: box-shadow 0.25s ease;
+}
+
+.site-header.scrolled .navbar {
+    box-shadow: 0 8px 24px rgba(11, 36, 71, 0.1);
+}
+
+.navbar-brand {
+    padding-top: 0.25rem;
+    padding-bottom: 0.25rem;
+}
+
+.brand-logo-img {
+    height: 62px;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.brand-logo-header {
+    height: 86px;
+}
+
+.brand-logo-img-sm {
+    height: 48px;
+}
+
+@media (max-width: 1199.98px) {
+    .brand-logo-header {
+        height: 68px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .brand-logo-img {
+        height: 44px;
+    }
+    .brand-logo-header {
+        height: 52px;
+    }
+}
+
+.site-header .navbar,
+.mobile-nav-list {
+    font-family: 'Poppins', 'Plus Jakarta Sans', sans-serif;
+}
+
+.site-header .navbar-nav .nav-link {
+    font-family: 'Poppins', 'Plus Jakarta Sans', sans-serif;
+    font-weight: 600;
+    font-size: 0.92rem;
+    letter-spacing: 0.025em;
+    color: var(--ink-900);
+    padding: 0.65rem 0.95rem !important;
+    border-radius: var(--radius-sm);
+    position: relative;
+}
+
+.site-header .navbar-nav .nav-link:hover,
+.site-header .navbar-nav .nav-link.active {
+    color: var(--royal-600);
+    background-color: var(--royal-100);
+}
+
+.dropdown-menu-modern {
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-lg);
+    padding: 0.5rem;
+    min-width: 230px;
+    margin-top: 0.4rem !important;
+}
+
+.dropdown-menu-modern .dropdown-item {
+    font-family: 'Poppins', 'Plus Jakarta Sans', sans-serif;
+    border-radius: var(--radius-sm);
+    padding: 0.55rem 0.9rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    color: var(--ink-700);
+}
+
+.dropdown-menu-modern .dropdown-item:hover,
+.dropdown-menu-modern .dropdown-item.active {
+    background-color: var(--royal-100);
+    color: var(--royal-700);
+}
+
+@media (min-width: 1200px) {
+    .navbar-nav .dropdown:hover > .dropdown-menu {
+        display: block;
+    }
+}
+
+/* Mobile Drawer */
+.mobile-nav-list .nav-link {
+    color: var(--ink-900);
+    font-weight: 600;
+    padding: 0.65rem 0.85rem;
+    border-radius: var(--radius-sm);
+}
+
+.mobile-nav-list .nav-link.active,
+.mobile-nav-list .nav-link:hover {
+    background: var(--royal-100);
+    color: var(--royal-700);
+}
+
+.nav-section-label {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-weight: 700;
+    color: var(--ink-500);
+    padding: 0.35rem 0.85rem 0.15rem;
+}
+
+/* ==========================================================================
+   Buttons
+   ========================================================================== */
+
+.btn-admissions,
+.btn-gold {
+    background-color: var(--gold-500);
+    border-color: var(--gold-500);
+    color: var(--navy-900);
+    font-weight: 700;
+    border-radius: var(--radius-sm);
+    transition: var(--transition);
+}
+
+.btn-admissions:hover,
+.btn-gold:hover {
+    background-color: var(--gold-400);
+    border-color: var(--gold-400);
+    color: var(--navy-900);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 18px rgba(201, 151, 44, 0.32);
+}
+
+.btn-royal {
+    background-color: var(--royal-700);
+    border-color: var(--royal-700);
+    color: #fff;
+    font-weight: 600;
+    border-radius: var(--radius-sm);
+}
+
+.btn-royal:hover {
+    background-color: var(--navy-800);
+    border-color: var(--navy-800);
+    color: #fff;
+    transform: translateY(-1px);
+}
+
+/* ==========================================================================
+   Hero Banners (Home + Subpages)
+   ========================================================================== */
+
+.hero-section {
+    position: relative;
+    min-height: 540px;
+    display: flex;
+    align-items: center;
+    background-color: var(--navy-900);
+    overflow: hidden;
+    color: #fff;
+}
+
+.hero-bg-carousel {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+}
+
+.hero-bg-carousel .carousel-inner,
+.hero-bg-carousel .carousel-item {
+    height: 100%;
+}
+
+.hero-bg-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(105deg, rgba(7, 23, 48, 0.92) 0%, rgba(11, 36, 71, 0.80) 52%, rgba(25, 55, 109, 0.56) 100%);
+}
+
+.hero-eyebrow {
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--gold-400);
+    background: rgba(201, 151, 44, 0.14);
+    border: 1px solid rgba(223, 176, 71, 0.35);
+    padding: 0.35rem 0.85rem;
+    border-radius: 999px;
+}
+
+.hero-title {
+    font-size: clamp(1.9rem, 3.8vw, 3.05rem);
+    font-weight: 900;
+    color: #fff;
+    line-height: 1.2;
+}
+
+.hero-lead {
+    font-size: 1.075rem;
+    color: rgba(255, 255, 255, 0.88);
+    max-width: 630px;
+}
+
+.hero-stat-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: var(--radius-md);
+    padding: 1.25rem;
+    color: #fff;
+}
+
+.hero-stat-value {
+    font-family: 'Merriweather', Georgia, serif;
+    font-size: 1.65rem;
+    font-weight: 900;
+    color: var(--gold-400);
+    line-height: 1.15;
+}
+
+.hero-stat-label {
+    font-size: 0.82rem;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+/* Inner Page Hero */
+.page-hero {
+    position: relative;
+    padding: 4rem 0 3.5rem;
+    background-size: cover;
+    background-position: center;
+    background-color: var(--navy-800);
+    color: #fff;
+}
+
+.page-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg, rgba(7, 23, 48, 0.92) 0%, rgba(25, 55, 109, 0.82) 100%);
+}
+
+.page-hero-title {
+    font-size: clamp(1.75rem, 3vw, 2.5rem);
+    font-weight: 900;
+    color: #fff;
+}
+
+.page-hero-subtitle {
+    color: rgba(255, 255, 255, 0.85);
+    max-width: 720px;
+    font-size: 1.02rem;
+}
+
+.page-breadcrumb .breadcrumb-item,
+.page-breadcrumb .breadcrumb-item a {
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 0.875rem;
+}
+
+.page-breadcrumb .breadcrumb-item.active {
+    color: var(--gold-400);
+    font-weight: 600;
+}
+
+.page-breadcrumb .breadcrumb-item + .breadcrumb-item::before {
+    color: rgba(255, 255, 255, 0.45);
+}
+
+/* ==========================================================================
+   Section Headers & Cards
+   ========================================================================== */
+
+.section-pad {
+    padding: 4.5rem 0;
+}
+
+.section-kicker {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--royal-600);
+    margin-bottom: 0.5rem;
+}
+
+.section-title {
+    font-size: clamp(1.5rem, 2.5vw, 2.15rem);
+    font-weight: 700;
+    color: var(--navy-800);
+    margin-bottom: 0.75rem;
+}
+
+.section-lead {
+    color: var(--ink-500);
+    max-width: 680px;
+}
+
+.title-accent {
+    width: 60px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--royal-600), var(--gold-500));
+    border-radius: 999px;
+}
+
+.academic-card {
+    background: var(--surface-white);
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+    overflow: hidden;
+    height: 100%;
+}
+
+.academic-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+    border-color: rgba(25, 55, 109, 0.22);
+}
+
+.icon-badge {
+    width: 52px;
+    height: 52px;
+    border-radius: var(--radius-sm);
+    background-color: var(--royal-100);
+    color: var(--royal-700);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.45rem;
+    flex-shrink: 0;
+}
+
+.icon-badge-gold {
+    background-color: var(--gold-100);
+    color: var(--gold-500);
+}
+
+.card-img-cover {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.trust-strip {
+    background-color: var(--navy-800);
+    color: #fff;
+    padding: 1.75rem 0;
+}
+
+.trust-item {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+}
+
+.trust-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: rgba(223, 176, 71, 0.16);
+    color: var(--gold-400);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    flex-shrink: 0;
+}
+
+/* ==========================================================================
+   Faculty & Staff Cards
+   ========================================================================== */
+
+.faculty-card {
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-md);
+    background: #fff;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+    height: 100%;
+}
+
+.faculty-card:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-3px);
+}
+
+.faculty-photo-wrap {
+    width: 110px;
+    height: 132px;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    border: 2px solid var(--surface-subtle);
+    background: var(--surface-light);
+    flex-shrink: 0;
+}
+
+.faculty-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+}
+
+.faculty-meta-list {
+    font-size: 0.875rem;
+}
+
+.faculty-meta-list li {
+    padding: 0.2rem 0;
+    border-bottom: 1px dashed var(--border-soft);
+}
+
+.faculty-meta-list li:last-child {
+    border-bottom: none;
+}
+
+/* ==========================================================================
+   Gallery & Lightbox
+   ========================================================================== */
+
+.gallery-tile {
+    position: relative;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    background: var(--navy-900);
+    aspect-ratio: 4 / 3;
+    cursor: pointer;
+    box-shadow: var(--shadow-sm);
+}
+
+.gallery-tile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.35s ease;
+}
+
+.gallery-tile:hover img {
+    transform: scale(1.06);
+}
+
+.gallery-tile-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent 40%, rgba(7, 23, 48, 0.82) 100%);
+    opacity: 0;
+    transition: opacity 0.25s ease;
+    display: flex;
+    align-items: flex-end;
+    padding: 1rem;
+    color: #fff;
+}
+
+.gallery-tile:hover .gallery-tile-overlay,
+.gallery-tile:focus-visible .gallery-tile-overlay {
+    opacity: 1;
+}
+
+/* ==========================================================================
+   Tables (Results, Disclosures, Fee Structure)
+   ========================================================================== */
+
+.table-academic {
+    border-color: var(--border-soft);
+}
+
+.table-academic thead th {
+    background-color: var(--navy-800);
+    color: #fff;
+    font-weight: 600;
+    font-size: 0.9rem;
+    border-color: var(--royal-700);
+    padding: 0.85rem 1rem;
+}
+
+.table-academic tbody td {
+    padding: 0.8rem 1rem;
+    vertical-align: middle;
+}
+
+/* ==========================================================================
+   CTA Banner & Footer
+   ========================================================================== */
+
+.cta-banner {
+    background: linear-gradient(135deg, var(--navy-800) 0%, var(--royal-700) 100%);
+    color: #fff;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    position: relative;
+}
+
+.site-footer {
+    background-color: var(--navy-900);
+}
+
+.footer-desc {
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 0.92rem;
+}
+
+.footer-heading {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--gold-400);
+    margin-bottom: 1rem;
+}
+
+.footer-links li {
+    margin-bottom: 0.5rem;
+}
+
+.footer-links a,
+.footer-contact a {
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 0.9rem;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+    color: var(--gold-400);
+    padding-left: 3px;
+}
+
+.footer-contact li {
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 0.9rem;
+}
+
+.footer-pill {
+    border-color: rgba(255, 255, 255, 0.25);
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 0.8rem;
+}
+
+.footer-pill:hover {
+    background: var(--gold-500);
+    border-color: var(--gold-500);
+    color: var(--navy-900);
+}
+
+.back-to-top {
+    position: fixed;
+    right: 1.5rem;
+    bottom: 1.5rem;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    z-index: 1040;
+    transition: var(--transition);
+}
+
+.back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* ==========================================================================
+   Print & Utilities
+   ========================================================================== */
+
+@media print {
+    .top-utility-bar,
+    .site-header,
+    .site-footer,
+    .back-to-top,
+    .no-print {
+        display: none !important;
+    }
+}
