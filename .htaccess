@@ -1,0 +1,10 @@
+Options -Indexes
+DirectoryIndex index.html
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Legacy .php / index-2.html -> .html redirects
+    RewriteRule ^index-2\.html$ index.html [R=301,L]
+    RewriteRule ^([a-zA-Z0-9_-]+)\.php$ $1.html [R=301,L]
+</IfModule>

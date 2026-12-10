@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Photo Gallery | Y.V. Rao Siddhartha College of Education</title>
+    <meta name="description" content="Explore campus life, academic gatherings, celebrations, and alumni meets at Y.V. Rao Siddhartha College of Education, Vijayawada.">
+    <meta name="theme-color" content="#0B2447">
+
+    <!-- Google Fonts: Merriweather (Display), Poppins (Navbar) & Plus Jakarta Sans (Body/UI) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@600;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Custom University Design System -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <a class="visually-hidden-focusable skip-to-content" href="#main-content">Skip to main content</a>
+
+    <!-- Top Institutional Info Bar -->
+    <div class="top-utility-bar d-none d-lg-block">
+        <div class="container">
+            <div class="d-flex flex-wrap justify-content-between align-items-center py-2 gap-3">
+                <div class="d-flex flex-wrap align-items-center gap-4 utility-contacts">
+                    <a href="tel:08662583313" class="utility-link">
+                        <i class="bi bi-telephone-fill me-1 text-gold"></i> 0866-2583313                    </a>
+                    <a href="tel:8074468544" class="utility-link">
+                        <i class="bi bi-phone-fill me-1 text-gold"></i> 8074468544                    </a>
+                    <a href="mailto:yvraosiddhartha@gmail.com" class="utility-link">
+                        <i class="bi bi-envelope-fill me-1 text-gold"></i> yvraosiddhartha@gmail.com                    </a>
+                    <span class="utility-meta">
+                        <i class="bi bi-geo-alt-fill me-1 text-gold"></i> Kanuru, Vijayawada - 520007
+                    </span>
+                </div>
+                <div class="d-flex align-items-center gap-3 utility-quicklinks">
+                    <a href="studentslist.html" class="utility-link">Students Data</a>
+                    <span class="utility-sep" aria-hidden="true">|</span>
+                    <a href="download.html" class="utility-link">Downloads</a>
+                    <span class="utility-sep" aria-hidden="true">|</span>
+                    <a href="results.html" class="utility-link">Results</a>
+                    <span class="utility-sep" aria-hidden="true">|</span>
+                    <a href="disclosure.html" class="utility-link">Mandatory Disclosure</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <header class="site-header sticky-top" id="siteHeader">
+    <nav class="navbar navbar-expand-xl navbar-light bg-white border-bottom" aria-label="Primary Navigation">
+        <div class="container">
+            <!-- College Brand Logo (Image Only) -->
+            <a class="navbar-brand d-flex align-items-center me-auto me-xl-0" href="index.html">
+                <img src="assets/images/logo-header.png" alt="Y.V. Rao Siddhartha College of Education" class="brand-logo-img brand-logo-header">
+            </a>
+
+            <!-- Mobile Controls -->
+            <div class="d-flex align-items-center gap-2 d-xl-none">
+                <a href="admissions.html" class="btn btn-gold btn-sm fw-semibold px-3">Admissions</a>
+                <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileNavDrawer" aria-controls="mobileNavDrawer" aria-label="Toggle navigation menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+
+            <!-- Desktop Navigation (Centered) -->
+            <div class="collapse navbar-collapse" id="primaryNavbar">
+                <ul class="navbar-nav mx-xl-auto align-items-xl-center gap-xl-1">
+                    <li class="nav-item">
+                        <a class="nav-link " href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle " href="about-college.html" id="navAbout" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            About
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-modern" aria-labelledby="navAbout">
+                            <li><a class="dropdown-item " href="about-college.html"><i class="bi bi-bank me-2"></i>About College</a></li>
+                            <li><a class="dropdown-item " href="principal.html"><i class="bi bi-person-badge me-2"></i>Principal's Profile</a></li>
+                            <li><a class="dropdown-item " href="disclosure.html"><i class="bi bi-file-earmark-check me-2"></i>Mandatory Disclosure</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle " href="academics.html" id="navAcademics" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Academics
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-modern" aria-labelledby="navAcademics">
+                            <li><a class="dropdown-item " href="academics.html"><i class="bi bi-mortarboard me-2"></i>Programs &amp; Curriculum</a></li>
+                            <li><a class="dropdown-item " href="faculty.html"><i class="bi bi-people me-2"></i>Faculty Profiles</a></li>
+                            <li><a class="dropdown-item " href="results.html"><i class="bi bi-award me-2"></i>University Results</a></li>
+                            <li><a class="dropdown-item " href="studentslist.html"><i class="bi bi-card-list me-2"></i>Students Data &amp; NCTE</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="laboratories.html" id="navCampus" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Campus
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-modern" aria-labelledby="navCampus">
+                            <li><a class="dropdown-item " href="laboratories.html"><i class="bi bi-building-gear me-2"></i>Infrastructure &amp; Labs</a></li>
+                            <li><a class="dropdown-item " href="events.html"><i class="bi bi-calendar-event me-2"></i>Events &amp; Alumni</a></li>
+                            <li><a class="dropdown-item active" href="gallery.html"><i class="bi bi-images me-2"></i>Photo Gallery</a></li>
+                            <li><a class="dropdown-item " href="download.html"><i class="bi bi-download me-2"></i>Official Downloads</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link " href="contact.html">Contact</a>
+                    </li>
+
+                    <li class="nav-item ms-xl-2">
+                        <a class="btn btn-admissions px-3 py-2" href="admissions.html">
+                            <i class="bi bi-journal-check me-1"></i> Admissions
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Offcanvas Drawer -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="mobileNavDrawer" aria-labelledby="mobileNavDrawerLabel">
+        <div class="offcanvas-header bg-navy text-white">
+            <a href="index.html" class="d-flex align-items-center" id="mobileNavDrawerLabel">
+                <img src="images/logo000001.png" alt="Y.V. Rao Siddhartha College of Education" class="brand-logo-img brand-logo-img-sm">
+            </a>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close navigation menu"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column justify-content-between">
+            <ul class="nav flex-column mobile-nav-list gap-1">
+                <li class="nav-item"><a class="nav-link " href="index.html"><i class="bi bi-house-door me-2"></i>Home</a></li>
+                <li class="nav-section-label mt-2">Institution</li>
+                <li class="nav-item"><a class="nav-link " href="about-college.html"><i class="bi bi-bank me-2"></i>About College</a></li>
+                <li class="nav-item"><a class="nav-link " href="principal.html"><i class="bi bi-person-badge me-2"></i>Principal's Profile</a></li>
+                <li class="nav-item"><a class="nav-link " href="disclosure.html"><i class="bi bi-file-earmark-check me-2"></i>Mandatory Disclosure</a></li>
+                <li class="nav-section-label mt-2">Academics</li>
+                <li class="nav-item"><a class="nav-link " href="academics.html"><i class="bi bi-mortarboard me-2"></i>Programs &amp; Curriculum</a></li>
+                <li class="nav-item"><a class="nav-link " href="admissions.html"><i class="bi bi-journal-check me-2"></i>Admissions &amp; Eligibility</a></li>
+                <li class="nav-item"><a class="nav-link " href="faculty.html"><i class="bi bi-people me-2"></i>Faculty Profiles</a></li>
+                <li class="nav-item"><a class="nav-link " href="results.html"><i class="bi bi-award me-2"></i>University Results</a></li>
+                <li class="nav-item"><a class="nav-link " href="studentslist.html"><i class="bi bi-card-list me-2"></i>Students Data</a></li>
+                <li class="nav-section-label mt-2">Campus &amp; Connect</li>
+                <li class="nav-item"><a class="nav-link " href="laboratories.html"><i class="bi bi-building-gear me-2"></i>Infrastructure &amp; Labs</a></li>
+                <li class="nav-item"><a class="nav-link " href="events.html"><i class="bi bi-calendar-event me-2"></i>Events &amp; Alumni</a></li>
+                <li class="nav-item"><a class="nav-link active" href="gallery.html"><i class="bi bi-images me-2"></i>Photo Gallery</a></li>
+                <li class="nav-item"><a class="nav-link " href="download.html"><i class="bi bi-download me-2"></i>Downloads</a></li>
+                <li class="nav-item"><a class="nav-link " href="contact.html"><i class="bi bi-envelope me-2"></i>Contact Us</a></li>
+            </ul>
+
+            <div class="mt-4 pt-3 border-top small text-muted">
+                <div class="mb-1"><i class="bi bi-telephone me-2 text-primary"></i>0866-2583313 / 8074468544</div>
+                <div><i class="bi bi-envelope me-2 text-primary"></i>yvraosiddhartha@gmail.com</div>
+            </div>
+        </div>
+    </div>
+</header>
+
+    <main id="main-content">
+    <section class="page-hero" style="background-image: url('images/gallery.jpg');">
+        <div class="page-hero-overlay"></div>
+        <div class="container position-relative z-2">
+            <nav aria-label="Breadcrumb" class="mb-3">
+                <ol class="breadcrumb page-breadcrumb mb-0">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                                                                                                <li class="breadcrumb-item"><a href="laboratories.html">Campus</a></li>
+                                                                                                                        <li class="breadcrumb-item active" aria-current="page">Photo Gallery</li>
+                                                            </ol>
+            </nav>
+            <span class="hero-eyebrow d-inline-block mb-2">Y.V. Rao Siddhartha College of Education</span>
+            <h1 class="page-hero-title mb-2">Campus Photo Gallery</h1>
+                            <p class="page-hero-subtitle mb-0">Moments from academic seminars, celebrations, teaching practice, and alumni meets at Y.V. Rao Siddhartha College of Education.</p>
+                    </div>
+    </section>
+    
+<section class="section-pad">
+    <div class="container">
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+            <div class="d-flex flex-wrap gap-2">
+                <button type="button" class="btn btn-royal btn-sm active" data-gallery-filter="all">All Photos (33)</button>
+                <button type="button" class="btn btn-outline-secondary btn-sm" data-gallery-filter="campus">Campus &amp; Academics</button>
+                <button type="button" class="btn btn-outline-secondary btn-sm" data-gallery-filter="events">Events &amp; Celebrations</button>
+                <button type="button" class="btn btn-outline-secondary btn-sm" data-gallery-filter="alumni">Alumni Meets</button>
+            </div>
+            <span class="small text-muted"><i class="bi bi-info-circle me-1"></i>Click any photo to open lightbox view</span>
+        </div>
+
+        <div class="row g-3">
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="events">
+                    <a href="images/gal/IMG_4728.JPG"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/gal/IMG_4728.JPG"
+                       data-title="Campus Event &amp; Celebrations">
+                        <img src="images/thumbnails/yv/IMG_4728.JPG" alt="Campus Event &amp; Celebrations" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>Campus Event &amp; Celebrations</span>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="events">
+                    <a href="images/gal/IMG_4730.JPG"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/gal/IMG_4730.JPG"
+                       data-title="Academic Gathering">
+                        <img src="images/thumbnails/yv/IMG_4730.JPG" alt="Academic Gathering" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>Academic Gathering</span>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="campus">
+                    <a href="images/gal/IMG_4731.JPG"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/gal/IMG_4731.JPG"
+                       data-title="Student Activities">
+                        <img src="images/thumbnails/yv/IMG_4731.JPG" alt="Student Activities" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>Student Activities</span>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="events">
+                    <a href="images/gal/IMG_4732.JPG"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/gal/IMG_4732.JPG"
+                       data-title="College Programme">
+                        <img src="images/thumbnails/yv/IMG_4732.JPG" alt="College Programme" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>College Programme</span>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="campus">
+                    <a href="images/thumbnails/yv/IMG_4733.JPG"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/thumbnails/yv/IMG_4733.JPG"
+                       data-title="Classroom &amp; Academic Session">
+                        <img src="images/thumbnails/yv/IMG_4733.JPG" alt="Classroom &amp; Academic Session" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>Classroom &amp; Academic Session</span>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="campus">
+                    <a href="images/gal/IMG_4735.JPG"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/gal/IMG_4735.JPG"
+                       data-title="Faculty &amp; Students">
+                        <img src="images/thumbnails/yv/IMG_4735.JPG" alt="Faculty &amp; Students" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>Faculty &amp; Students</span>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="alumni">
+                    <a href="images/gal/2nd Alumni meet.jpg"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/gal/2nd Alumni meet.jpg"
+                       data-title="2nd Alumni Meet">
+                        <img src="images/thumbnails/yv/2nd Alumni meet.jpg" alt="2nd Alumni Meet" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>2nd Alumni Meet</span>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="alumni">
+                    <a href="images/gal/Alumni Meet.jpg"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/gal/Alumni Meet.jpg"
+                       data-title="Alumni Meet Celebration">
+                        <img src="images/thumbnails/yv/Alumni Meet.jpg" alt="Alumni Meet Celebration" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>Alumni Meet Celebration</span>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="events">
+                    <a href="images/gal/DSC_5978.JPG"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/gal/DSC_5978.JPG"
+                       data-title="Campus Celebration">
+                        <img src="images/thumbnails/yv/DSC_5978.JPG" alt="Campus Celebration" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>Campus Celebration</span>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="events">
+                    <a href="images/gal/DSC_6010.JPG"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/gal/DSC_6010.JPG"
+                       data-title="Cultural &amp; Academic Event">
+                        <img src="images/thumbnails/yv/DSC_6010.JPG" alt="Cultural &amp; Academic Event" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>Cultural &amp; Academic Event</span>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="events">
+                    <a href="images/gal/DSC_6029.JPG"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/gal/DSC_6029.JPG"
+                       data-title="Seminar &amp; Guest Lecture">
+                        <img src="images/thumbnails/yv/DSC_6029.JPG" alt="Seminar &amp; Guest Lecture" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>Seminar &amp; Guest Lecture</span>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="events">
+                    <a href="images/gal/DSC_6048.JPG"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/gal/DSC_6048.JPG"
+                       data-title="Stage Programme">
+                        <img src="images/thumbnails/yv/DSC_6048.JPG" alt="Stage Programme" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>Stage Programme</span>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="events">
+                    <a href="images/gal/DSC_6061.JPG"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/gal/DSC_6061.JPG"
+                       data-title="Student Presentations">
+                        <img src="images/thumbnails/yv/DSC_6061.JPG" alt="Student Presentations" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>Student Presentations</span>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="events">
+                    <a href="images/gal/DSC_6083.JPG"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/gal/DSC_6083.JPG"
+                       data-title="College Assembly">
+                        <img src="images/thumbnails/yv/DSC_6083.JPG" alt="College Assembly" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>College Assembly</span>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="campus">
+                    <a href="images/gal/DSC_6137.JPG"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/gal/DSC_6137.JPG"
+                       data-title="Group Moment at Campus">
+                        <img src="images/thumbnails/yv/DSC_6137.JPG" alt="Group Moment at Campus" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>Group Moment at Campus</span>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="campus">
+                    <a href="images/gal/DSC_0065.JPG"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/gal/DSC_0065.JPG"
+                       data-title="Academic Activity">
+                        <img src="images/thumbnails/yv/DSC_0065.JPG" alt="Academic Activity" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>Academic Activity</span>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="campus">
+                    <a href="images/gal/DSC_0066.JPG"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/gal/DSC_0066.JPG"
+                       data-title="Student Participation">
+                        <img src="images/thumbnails/yv/DSC_0066.JPG" alt="Student Participation" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>Student Participation</span>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="campus">
+                    <a href="images/gal/DSC_0227.JPG"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/gal/DSC_0227.JPG"
+                       data-title="Campus Life">
+                        <img src="images/thumbnails/yv/DSC_0227.JPG" alt="Campus Life" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>Campus Life</span>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="events">
+                    <a href="images/thumbnails/yv/DSC_7305 copy.jpg"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/thumbnails/yv/DSC_7305 copy.jpg"
+                       data-title="College Gathering">
+                        <img src="images/thumbnails/yv/DSC_7305 copy.jpg" alt="College Gathering" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>College Gathering</span>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="events">
+                    <a href="images/gal/DSC_6592.JPG"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/gal/DSC_6592.JPG"
+                       data-title="Annual Function">
+                        <img src="images/thumbnails/yv/DSC_6592.JPG" alt="Annual Function" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>Annual Function</span>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="events">
+                    <a href="images/gal/DSC_6600.JPG"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/gal/DSC_6600.JPG"
+                       data-title="Award &amp; Recognition">
+                        <img src="images/thumbnails/yv/DSC_6600.JPG" alt="Award &amp; Recognition" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>Award &amp; Recognition</span>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="events">
+                    <a href="images/gal/DSC_6597.JPG"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/gal/DSC_6597.JPG"
+                       data-title="Dignitaries &amp; Faculty">
+                        <img src="images/thumbnails/yv/DSC_6597.JPG" alt="Dignitaries &amp; Faculty" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>Dignitaries &amp; Faculty</span>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="campus">
+                    <a href="images/thumbnails/yv/DSC_0016.JPG"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/thumbnails/yv/DSC_0016.JPG"
+                       data-title="Campus Workshop">
+                        <img src="images/thumbnails/yv/DSC_0016.JPG" alt="Campus Workshop" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>Campus Workshop</span>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="campus">
+                    <a href="images/gal/DSC_0022.JPG"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/gal/DSC_0022.JPG"
+                       data-title="Interactive Session">
+                        <img src="images/thumbnails/yv/DSC_0022.JPG" alt="Interactive Session" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>Interactive Session</span>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="campus">
+                    <a href="images/gal/CSC_0175.JPG"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/gal/CSC_0175.JPG"
+                       data-title="Co-Curricular Activities">
+                        <img src="images/thumbnails/yv/CSC_0175.JPG" alt="Co-Curricular Activities" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>Co-Curricular Activities</span>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="campus">
+                    <a href="images/gal/DSC_0200.JPG"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/gal/DSC_0200.JPG"
+                       data-title="Teaching Practice &amp; Labs">
+                        <img src="images/thumbnails/yv/DSC_0200.JPG" alt="Teaching Practice &amp; Labs" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>Teaching Practice &amp; Labs</span>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="campus">
+                    <a href="images/gal/DSC_0247.JPG"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/gal/DSC_0247.JPG"
+                       data-title="Campus Facilities">
+                        <img src="images/thumbnails/yv/DSC_0247.JPG" alt="Campus Facilities" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>Campus Facilities</span>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="campus">
+                    <a href="images/gal/DSC_0234.JPG"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/gal/DSC_0234.JPG"
+                       data-title="Student Trainees">
+                        <img src="images/thumbnails/yv/DSC_0234.JPG" alt="Student Trainees" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>Student Trainees</span>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="events">
+                    <a href="images/gal/20140122_141622.jpg"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/gal/20140122_141622.jpg"
+                       data-title="Campus Heritage Moment">
+                        <img src="images/thumbnails/yv/20140122_141622.jpg" alt="Campus Heritage Moment" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>Campus Heritage Moment</span>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="events">
+                    <a href="images/gal/20140122_154803.jpg"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/gal/20140122_154803.jpg"
+                       data-title="College Cultural Programme">
+                        <img src="images/thumbnails/yv/20140122_154803.jpg" alt="College Cultural Programme" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>College Cultural Programme</span>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="events">
+                    <a href="images/thumbnails/yv/DSC_0414.JPG"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/thumbnails/yv/DSC_0414.JPG"
+                       data-title="Academic Seminar">
+                        <img src="images/thumbnails/yv/DSC_0414.JPG" alt="Academic Seminar" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>Academic Seminar</span>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="campus">
+                    <a href="images/gal/DSC_0442.JPG"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/gal/DSC_0442.JPG"
+                       data-title="Faculty &amp; Students Together">
+                        <img src="images/thumbnails/yv/DSC_0442.JPG" alt="Faculty &amp; Students Together" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>Faculty &amp; Students Together</span>
+                        </div>
+                    </a>
+                </div>
+                            <div class="col-6 col-md-4 col-lg-3" data-gallery-item data-category="campus">
+                    <a href="images/gal/DSC_0453.JPG"
+                       class="gallery-tile d-block"
+                       data-lightbox="true"
+                       data-src="images/gal/DSC_0453.JPG"
+                       data-title="Commemorative Group Photo">
+                        <img src="images/thumbnails/yv/DSC_0453.JPG" alt="Commemorative Group Photo" loading="lazy">
+                        <div class="gallery-tile-overlay">
+                            <span class="small fw-semibold"><i class="bi bi-zoom-in me-1"></i>Commemorative Group Photo</span>
+                        </div>
+                    </a>
+                </div>
+                    </div>
+    </div>
+</section>
+
+<div class="modal fade" id="imageLightboxModal" tabindex="-1" aria-labelledby="lightboxCaption" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content bg-dark text-white border-0 shadow-lg">
+            <div class="modal-header border-secondary border-opacity-25">
+                <div>
+                    <h5 class="modal-title text-white fs-6 mb-0" id="lightboxCaption">Campus Photograph</h5>
+                    <small class="text-white-50" id="lightboxCounter"></small>
+                </div>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body text-center p-2 p-md-3 position-relative">
+                <img id="lightboxImage" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Selected campus photograph" class="img-fluid rounded" style="max-height: 75vh; object-fit: contain;">
+            </div>
+            <div class="modal-footer border-secondary border-opacity-25 justify-content-between">
+                <button type="button" class="btn btn-outline-light btn-sm" id="lightboxPrev">
+                    <i class="bi bi-chevron-left me-1"></i> Previous
+                </button>
+                <button type="button" class="btn btn-outline-light btn-sm" id="lightboxNext">
+                    Next <i class="bi bi-chevron-right ms-1"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+    </main>
+
+    <!-- Institutional Footer -->
+    <footer class="site-footer text-white pt-5 pb-4 mt-auto">
+        <div class="container">
+            <div class="row g-4 pb-4 border-bottom border-white border-opacity-10">
+                <!-- Brand & About -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="mb-3">
+                        <a href="index.html" class="d-inline-block">
+                            <img src="images/logo000001.png" alt="Y.V. Rao Siddhartha College of Education" class="brand-logo-img">
+                        </a>
+                    </div>
+                    <p class="footer-desc mb-3">
+                        Established in 1983 by the Siddhartha Academy of General &amp; Technical Education, Vijayawada. Approved by NCTE and accorded permanent affiliation by Krishna University, Machilipatnam.
+                    </p>
+                    <div class="d-flex flex-wrap gap-2">
+                        <a href="https://ncte.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-sm footer-pill">
+                            <i class="bi bi-shield-check me-1"></i> NCTE Portal
+                        </a>
+                        <a href="disclosure.html" class="btn btn-outline-light btn-sm footer-pill">
+                            <i class="bi bi-file-earmark-text me-1"></i> Mandatory Disclosure
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-2 col-md-6 col-6">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="list-unstyled footer-links mb-0">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about-college.html">About College</a></li>
+                        <li><a href="principal.html">Principal's Profile</a></li>
+                        <li><a href="events.html">Events &amp; Alumni</a></li>
+                        <li><a href="gallery.html">Photo Gallery</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Academics & Resources -->
+                <div class="col-lg-3 col-md-6 col-6">
+                    <h4 class="footer-heading">Academics &amp; Campus</h4>
+                    <ul class="list-unstyled footer-links mb-0">
+                        <li><a href="academics.html">B.Ed. Program &amp; Curriculum</a></li>
+                        <li><a href="admissions.html">Admissions &amp; Eligibility</a></li>
+                        <li><a href="faculty.html">Faculty Directory</a></li>
+                        <li><a href="laboratories.html">Infrastructure &amp; Labs</a></li>
+                        <li><a href="results.html">University Results</a></li>
+                        <li><a href="studentslist.html">Students Data</a></li>
+                        <li><a href="download.html">Official Downloads</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-heading">Contact Information</h4>
+                    <ul class="list-unstyled footer-contact mb-0">
+                        <li class="d-flex gap-2 mb-2">
+                            <i class="bi bi-geo-alt-fill text-gold flex-shrink-0 mt-1"></i>
+                            <span>Kanuru, Penamaluru Mandal, Vijayawada - 520007, Krishna District, Andhra Pradesh, India.</span>
+                        </li>
+                        <li class="d-flex gap-2 mb-2">
+                            <i class="bi bi-telephone-fill text-gold flex-shrink-0 mt-1"></i>
+                            <span>
+                                <a href="tel:08662583313">0866-2583313</a>,
+                                <a href="tel:8074468544">8074468544</a>
+                            </span>
+                        </li>
+                        <li class="d-flex gap-2 mb-3">
+                            <i class="bi bi-envelope-fill text-gold flex-shrink-0 mt-1"></i>
+                            <a href="mailto:yvraosiddhartha@gmail.com">yvraosiddhartha@gmail.com</a>
+                        </li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-gold btn-sm fw-semibold">
+                        <i class="bi bi-send me-1"></i> Send Enquiry
+                    </a>
+                </div>
+            </div>
+
+            <!-- Copyright Row -->
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center pt-3 gap-2 footer-bottom">
+                <p class="mb-0 small text-white-50">
+                    &copy; 2026 Y.V. Rao Siddhartha College of Education. All Rights Reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button type="button" id="backToTop" class="btn btn-gold back-to-top shadow" aria-label="Back to top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <!-- Custom Site Script -->
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
